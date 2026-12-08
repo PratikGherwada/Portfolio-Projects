@@ -86,6 +86,7 @@ set suicide(rename=(suicides_no=tmp_id));
 
 	if findc(tmp_id, 'a', 'i') then
 		suicides_no=input(DIGITS, 5.);
+	else suicides_no=input(DIGITS, 5.);
 drop tmp_id;
 run;
 
